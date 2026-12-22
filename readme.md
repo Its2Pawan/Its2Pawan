@@ -40,7 +40,7 @@ I build systems that have to stay online: Discord audio infrastructure, Minecraf
 - ⚙️ **Focus:** backend services, bots, automation, payment/webhook flows and developer tooling
 - 🗄️ **Data:** SQL · MySQL · SQLite · MongoDB · Redis
 - 🌐 **Home on the web:** [its2pawan.us.ci](https://its2pawan.us.ci/) · identity HQ: [its2pawan-hq](https://github.com/Its2Pawan/its2pawan-hq)
-- 💬 **Discord:** `@its2pawan` · ✉️ [contact@its2pawan.us.ci](mailto:contact@its2pawan.us.ci)
+- 💬 **Discord:** `@allay_gaming_x` · ✉️ [contact@its2pawan.us.ci](mailto:contact@its2pawan.us.ci)
 
 ---
 
@@ -203,7 +203,7 @@ LgKc1NhBS6J7J8Eh8YQkLpcz2rMasWnbD3
 
 <br/><br/>
 
-**Discord:** `@its2pawan` · **Email:** [contact@its2pawan.us.ci](mailto:contact@its2pawan.us.ci) · **Location:** Delhi, India (IST, UTC+5:30)
+**Discord:** `@allay_gaming_x` · **Email:** [contact@its2pawan.us.ci](mailto:contact@its2pawan.us.ci) · **Location:** Delhi, India (IST, UTC+5:30)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:0d1117,50:1f6feb,100:58a6ff&section=footer" width="100%" alt="Footer" />
 
