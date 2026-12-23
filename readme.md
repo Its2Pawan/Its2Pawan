@@ -1,55 +1,31 @@
-<div align="center">
+# Pawan Kumar (Its2Pawan) — Backend & Plugin Engineer from Delhi
 
+I'm **Pawan Kumar**, known online as **Its2Pawan** — a backend and plugin engineer from **Delhi, India**. I build systems that have to stay online: Discord audio infrastructure, Minecraft Paper/Purpur server plugins, Lavalink tooling, Android apps, automation, and the APIs and databases behind them — with **Python, Node.js, Java and TypeScript**, backed by **SQL, MongoDB and Redis**.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0d1117,50:1f6feb,100:58a6ff&section=header&text=Its2Pawan&fontSize=68&fontColor=ffffff&fontAlignY=40&desc=Pawan%20Kumar%20%7C%20Backend%20and%20Plugin%20Engineer&descSize=20&descAlignY=62&animation=fadeIn" width="100%" alt="Its2Pawan banner" />
+🌐 **Official HQ (all verified profiles):** [its2pawan.github.io/its2pawan-hq](https://its2pawan.github.io/its2pawan-hq/) · **Portfolio:** [its2pawan.us.ci](https://its2pawan.us.ci/)
 
+## What I build
 
-<a href="https://github.com/Its2Pawan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=720&height=50&lines=Python+%C2%B7+Node.js+%C2%B7+Java+%C2%B7+TypeScript;Discord+Audio+%26+Minecraft+Plugins;SQL+%C2%B7+MongoDB+%C2%B7+Redis+%C2%B7+Automation;Backend+Systems+That+Stay+Online" alt="Typing intro" />
-</a>
+- 🎧 **Noor Music Bot** — Discord audio with resilient playback, queues, filters and recovery: [noorbot.ggora.de](https://noorbot.ggora.de/)
+- 🧩 **Minecraft plugins** — Paper/Purpur plugins on [Modrinth](https://modrinth.com/user/Its2Pawan) and [Hangar](https://hangar.papermc.io/Its2Pawan): lifesteal, economy, SMP and server tooling
+- 🧰 **All-in-One Skill** — a collected library of agent skills with an npx installer: [github.com/Its2Pawan/all-in-one-skill](https://github.com/Its2Pawan/all-in-one-skill)
+- 📱 **BeeRoom & Lama** — an Android browser and a Minecraft Java Android launcher, built in the open
+- 🔌 **InstaLink & Modrinth MCP** — Lavalink source plugin and an MCP server for Modrinth
+- 🖥️ **WebSSH** — browser-based SSH client: [webssh-five.vercel.app](https://webssh-five.vercel.app)
 
+## Writing
 
-<br/>
+I write about AI agents, plugins and building in public on [dev.to](https://dev.to/its2pawan) and [Hashnode](https://its2pawan.hashnode.dev/). Start with [AI Agents Are Not Magic: How I Actually Use AI to Build Faster](https://dev.to/its2pawan/ai-agents-are-not-magic-how-i-actually-use-ai-to-build-faster-20pi).
 
+## Find Its2Pawan everywhere
 
-<img src="https://komarev.com/ghpvc/?username=Its2Pawan&label=Profile+Views&color=1f6feb&style=for-the-badge&labelColor=0d1117" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/Its2Pawan?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=0d1117&color=1f6feb" alt="Followers" />
-<img src="https://img.shields.io/badge/Delhi%2C_India-IST_UTC%2B5%3A30-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=0d1117" alt="Delhi, India IST" />
-<img src="https://img.shields.io/badge/hozvik.cloud-1f6feb?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=0d1117" alt="hozvik.cloud" />
-<a href="https://github.com/sponsors/ALLAY-XD-20"><img src="https://img.shields.io/badge/Sponsor-ALLAY--XD--20-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor ALLAY-XD-20" /></a>
-
-
-<br/><br/>
-
-
-<a href="https://its2pawan.us.ci/"><img src="https://img.shields.io/badge/Portfolio-its2pawan.us.ci-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfolio" /></a>
-<a href="https://www.youtube.com/@its2pawan"><img src="https://img.shields.io/badge/YouTube-Its2Pawan-1f6feb?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube" /></a>
-<a href="https://www.instagram.com/its2pawan"><img src="https://img.shields.io/badge/Instagram-its2pawan-1f6feb?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
-<a href="https://dev.to/its2pawan"><img src="https://img.shields.io/badge/dev.to-its2pawan-1f6feb?style=for-the-badge&logo=devdotto&logoColor=white&labelColor=0d1117" alt="dev.to" /></a>
-<a href="https://hashnode.com/@its2pawan"><img src="https://img.shields.io/badge/Hashnode-its2pawan-1f6feb?style=for-the-badge&logo=hashnode&logoColor=white&labelColor=0d1117" alt="Hashnode" /></a>
-<a href="https://modrinth.com/user/Its2Pawan"><img src="https://img.shields.io/badge/Modrinth-Its2Pawan-1f6feb?style=for-the-badge&logo=modrinth&logoColor=white&labelColor=0d1117" alt="Modrinth" /></a>
-<a href="https://hangar.papermc.io/Its2Pawan"><img src="https://img.shields.io/badge/Hangar-Its2Pawan-1f6feb?style=for-the-badge&labelColor=0d1117" alt="Hangar" /></a>
-<a href="https://vercel.com/its2pawan"><img src="https://img.shields.io/badge/Vercel-its2pawan-1f6feb?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Vercel" /></a>
-<a href="mailto:contact@its2pawan.us.ci"><img src="https://img.shields.io/badge/Email-contact%40its2pawan.us.ci-1f6feb?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
-
-
-</div>
-
+- GitHub: [github.com/Its2Pawan](https://github.com/Its2Pawan)
+- Portfolio: [its2pawan.us.ci](https://its2pawan.us.ci/) · Official HQ: [its2pawan.github.io/its2pawan-hq](https://its2pawan.github.io/its2pawan-hq/)
+- dev.to: [dev.to/its2pawan](https://dev.to/its2pawan) · Hashnode: [its2pawan.hashnode.dev](https://its2pawan.hashnode.dev/) ([@its2pawan](https://hashnode.com/@its2pawan)) · Medium: [medium.com/@Its2Pawan](https://medium.com/@Its2Pawan)
+- Modrinth: [modrinth.com/user/Its2Pawan](https://modrinth.com/user/Its2Pawan) · Hangar: [hangar.papermc.io/Its2Pawan](https://hangar.papermc.io/Its2Pawan)
+- itch.io: [its2pawan.itch.io](https://its2pawan.itch.io/) · Instagram: [@its2pawan](https://www.instagram.com/its2pawan/) · YouTube: [@its2pawan](https://www.youtube.com/@its2pawan)
+- Email: [contact@its2pawan.us.ci](mailto:contact@its2pawan.us.ci)
 
 ---
 
-
-## 👋 About
-
-
-I'm **Pawan Kumar (Its2Pawan)**, a backend and plugin engineer from **Delhi, India** 🇮🇳.
-
-
-I build systems that have to stay online: Discord audio infrastructure, Minecraft server plugins, automation, and the APIs and databases behind them — with **Python, Node.js, Java and TypeScript**, backed by **SQL, MongoDB and Redis**.
-
-
-- 🎧 **Flagship:** [Noor Music Bot](https://noorbot.ggora.de/) — Discord audio with resilient playback, queues, filters and recovery
-- 🧩 **Plugins:** Paper / Bukkit plugins published on [Modrinth](https://modrinth.com/user/Its2Pawan) and [Hangar](https://hangar.papermc.io/Its2Pawan)
-- ⚙️ **Focus:** backend services, bots, automation, payment/webhook flows and developer tooling
-- 🗄️ **Data:** SQL · MySQL · SQLite · MongoDB · Redis
-- 🌐 **Home on the web:** [its2pawan.us.ci](https://its2pawan.us.ci/) · ident
+*Pawan Kumar (Its2Pawan) · Backend & plugin engineer · Delhi, India · Python · Node.js · Java · TypeScript*
