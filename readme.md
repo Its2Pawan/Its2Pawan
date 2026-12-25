@@ -19,9 +19,9 @@
 
 <br/>
 
-# Pawan Kumar (Its2Pawan) — Backend & Plugin Engineer from Delhi
+# Pawan Kumar (Its2Pawan) — Vibe Coder from Delhi
 
-I'm **Pawan Kumar**, known online as **Its2Pawan** — a backend and plugin engineer from **Delhi, India**. I build systems that have to stay online: Discord audio infrastructure, Minecraft Paper/Purpur server plugins, Lavalink tooling, Android apps, automation, and the APIs and databases behind them — with **Python, Node.js, Java and TypeScript**, backed by **SQL, MongoDB and Redis**.
+I'm **Pawan Kumar**, known online as **Its2Pawan** — a Vibe Coder from **Delhi, India**. I build systems that have to stay online: Discord audio infrastructure, Minecraft Paper/Purpur server plugins, Lavalink tooling, Android apps, automation, and the APIs and databases behind them — with **Python, Node.js, Java and TypeScript**, backed by **SQL, MongoDB and Redis**.
 
 🌐 **Official HQ (all verified profiles):** [its2pawan.github.io/its2pawan-hq](https://its2pawan.github.io/its2pawan-hq/) · **Portfolio:** [its2pawan.us.ci](https://its2pawan.us.ci/)
 
