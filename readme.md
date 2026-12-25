@@ -30,9 +30,9 @@ I'm **Pawan Kumar**, known online as **Its2Pawan** — a Vibe Coder from **Delhi
 | Field | Details |
 |---|---|
 | Name | Its2Pawan |
-| Real Name | Pawan |
+| Real Name | Pawan Kumar |
 | Location | Delhi, India |
-| Focus | Backend development, automation, and databases |
+| Focus | Vibe Coding, backend development, automation, and databases |
 | Languages | Python, JavaScript (Node.js) |
 | Databases | SQL, MongoDB |
 | Portfolio | [its2pawan.us.ci](https://its2pawan.us.ci) |
@@ -114,7 +114,7 @@ I'm **Pawan Kumar**, known online as **Its2Pawan** — a Vibe Coder from **Delhi
 
 ## 🔗 Find Its2Pawan everywhere
 
-- GitHub: [github.com/Its2Pawan](https://github.com/Its2Pawan)
+- GitHub: [github.com/Its2Pawan](https://github.com/Its2Pawan) · GitHub (ALLAY-XD-20): [github.com/ALLAY-XD-20](https://github.com/ALLAY-XD-20)
 - Portfolio: [its2pawan.us.ci](https://its2pawan.us.ci/) · Official HQ: [its2pawan.github.io/its2pawan-hq](https://its2pawan.github.io/its2pawan-hq/)
 - dev.to: [dev.to/its2pawan](https://dev.to/its2pawan) · Hashnode: [its2pawan.hashnode.dev](https://its2pawan.hashnode.dev/) ([@its2pawan](https://hashnode.com/@its2pawan)) · Medium: [medium.com/@Its2Pawan](https://medium.com/@Its2Pawan)
 - Modrinth: [modrinth.com/user/Its2Pawan](https://modrinth.com/user/Its2Pawan) · Hangar: [hangar.papermc.io/Its2Pawan](https://hangar.papermc.io/Its2Pawan)
